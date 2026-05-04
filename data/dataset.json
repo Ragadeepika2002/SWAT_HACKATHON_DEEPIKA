@@ -1,0 +1,752 @@
+[
+  {
+    "campaign_name": "Barnes-Rivera",
+    "business_objective": "Increase conversions by 35%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Google Ads"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Dunn, Rose and Leonard",
+    "business_objective": "Increase conversions by 49%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "LinkedIn",
+      "Instagram",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Olson-Taylor",
+    "business_objective": "Increase conversions by 10%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Google Ads",
+      "LinkedIn",
+      "Email"
+    ],
+    "budget": 11992,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Griffith Ltd",
+    "business_objective": "Increase conversions by 13%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Google Ads",
+      "Instagram",
+      "LinkedIn"
+    ],
+    "budget": 9821,
+    "timeline": "Q3 Campaign (90 days)",
+    "success_metrics": "Brand Awareness",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Donaldson PLC",
+    "business_objective": "Increase conversions by 16%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "LinkedIn",
+      "Google Ads",
+      "Instagram"
+    ],
+    "budget": 8381,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Mccoy LLC",
+    "business_objective": "Increase conversions by 54%",
+    "target_audience": "Enterprise decision makers",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Google Ads",
+      "Email",
+      "LinkedIn"
+    ],
+    "budget": null,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Conversion rate",
+    "constraints": "Daily budget capped strictly"
+  },
+  {
+    "campaign_name": "Compton, Ellison and Page",
+    "business_objective": "Increase conversions by 10%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "LinkedIn"
+    ],
+    "budget": 13860,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Click-Through Rate (CTR)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Smith-Warner",
+    "business_objective": "Increase conversions by 43%",
+    "target_audience": "Freelance developers",
+    "key_message": "Drive customer loyalty and retention",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "Instagram"
+    ],
+    "budget": 19435,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Click-Through Rate (CTR)",
+    "constraints": "Daily budget capped strictly"
+  },
+  {
+    "campaign_name": "Mason-Jordan",
+    "business_objective": "Increase conversions by 11%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 13066,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Click-Through Rate (CTR)",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Flowers LLC",
+    "business_objective": "Increase conversions by 55%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Email",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": null,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Miller, Chavez and Savage",
+    "business_objective": "Increase conversions by 48%",
+    "target_audience": "Enterprise decision makers",
+    "key_message": "Drive customer loyalty and retention",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "LinkedIn"
+    ],
+    "budget": 11635,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Harrison, Roman and Wong",
+    "business_objective": "Increase conversions by 50%",
+    "target_audience": "Enterprise decision makers",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "LinkedIn"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Click-Through Rate (CTR)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Perez Ltd",
+    "business_objective": "Increase conversions by 11%",
+    "target_audience": "Small business owners",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Email",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 16952,
+    "timeline": "Flash Sale (7 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "French-Jenkins",
+    "business_objective": "Increase conversions by 38%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Google Ads"
+    ],
+    "budget": 5365,
+    "timeline": "Q3 Campaign (90 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "Cox-Lopez",
+    "business_objective": "Increase conversions by 22%",
+    "target_audience": "Small business owners",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Q3 Campaign (90 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Hughes-Barron",
+    "business_objective": "Increase conversions by 29%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Drive customer loyalty and retention",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Click-Through Rate (CTR)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Smith, Macdonald and Wilson",
+    "business_objective": "Increase conversions by 12%",
+    "target_audience": "Freelance developers",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Google Ads",
+      "Email",
+      "LinkedIn"
+    ],
+    "budget": 10650,
+    "timeline": "Flash Sale (7 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Daily budget capped strictly"
+  },
+  {
+    "campaign_name": "Stanton-Prince",
+    "business_objective": "Increase conversions by 31%",
+    "target_audience": "Gen Z consumers",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "Little and Sons",
+    "business_objective": "Increase conversions by 18%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Google Ads"
+    ],
+    "budget": 9289,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Wilkerson Group",
+    "business_objective": "Increase conversions by 10%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Drive customer loyalty and retention",
+    "channels": [
+      "Email",
+      "Instagram",
+      "Google Ads"
+    ],
+    "budget": 10166,
+    "timeline": "Q3 Campaign (90 days)",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "Daily budget capped strictly"
+  },
+  {
+    "campaign_name": "Thompson Ltd",
+    "business_objective": "Increase conversions by 51%",
+    "target_audience": "Small business owners",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 10635,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Hill-Washington",
+    "business_objective": "Increase conversions by 54%",
+    "target_audience": "Enterprise decision makers",
+    "key_message": "Drive customer loyalty and retention",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Daily budget capped strictly"
+  },
+  {
+    "campaign_name": "Jones-Cabrera",
+    "business_objective": "Increase conversions by 52%",
+    "target_audience": "Small business owners",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Flash Sale (7 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Price-Thomas",
+    "business_objective": "Increase conversions by 53%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Email",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 7760,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Conversion rate",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Horne PLC",
+    "business_objective": "Increase conversions by 28%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "LinkedIn"
+    ],
+    "budget": 16007,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Marks, Harris and Smith",
+    "business_objective": "Increase conversions by 46%",
+    "target_audience": "Small business owners",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 16392,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Mccall Ltd",
+    "business_objective": "Increase conversions by 26%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "LinkedIn",
+      "Instagram",
+      "Google Ads"
+    ],
+    "budget": 11118,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "Allen-Martinez",
+    "business_objective": "Increase conversions by 40%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Q3 Campaign (90 days)",
+    "success_metrics": "Click-Through Rate (CTR)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Curry PLC",
+    "business_objective": "Increase conversions by 10%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "Instagram"
+    ],
+    "budget": 6451,
+    "timeline": "Flash Sale (7 days)",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Pineda-Rice",
+    "business_objective": "Increase conversions by 35%",
+    "target_audience": "Gen Z consumers",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Stafford Ltd",
+    "business_objective": "Increase conversions by 38%",
+    "target_audience": "Small business owners",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Email",
+      "LinkedIn",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Johnson, Fox and Russo",
+    "business_objective": "Increase conversions by 42%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "Hickman-Carter",
+    "business_objective": "Increase conversions by 13%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Google Ads",
+      "LinkedIn",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Conversion rate",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Morrow-Flores",
+    "business_objective": "Increase conversions by 46%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Google Ads"
+    ],
+    "budget": null,
+    "timeline": "Flash Sale (7 days)",
+    "success_metrics": "Conversion rate",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Anderson Group",
+    "business_objective": "Increase conversions by 31%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Google Ads"
+    ],
+    "budget": 7758,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Keller, Kelly and Wilson",
+    "business_objective": "Increase conversions by 19%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Google Ads",
+      "Email",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Conversion rate",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Meadows Group",
+    "business_objective": "Increase conversions by 16%",
+    "target_audience": "Freelance developers",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "LinkedIn",
+      "Google Ads",
+      "Email"
+    ],
+    "budget": 9370,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Daily budget capped strictly"
+  },
+  {
+    "campaign_name": "Sanchez LLC",
+    "business_objective": "Increase conversions by 47%",
+    "target_audience": "Small business owners",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "LinkedIn",
+      "Google Ads",
+      "Instagram"
+    ],
+    "budget": 6599,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Sharp and Sons",
+    "business_objective": "Increase conversions by 23%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Brand Awareness",
+    "constraints": "None"
+  },
+  {
+    "campaign_name": "Oconnor Inc",
+    "business_objective": "Increase conversions by 17%",
+    "target_audience": "Gen Z consumers",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "Google Ads",
+      "Email",
+      "Instagram"
+    ],
+    "budget": 10180,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Myers-Santiago",
+    "business_objective": "Increase conversions by 38%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Instagram",
+      "Email",
+      "Google Ads"
+    ],
+    "budget": 17016,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Brand Awareness",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Hurley-Nguyen",
+    "business_objective": "Increase conversions by 33%",
+    "target_audience": "Enterprise decision makers",
+    "key_message": "Secure your data against modern threats",
+    "channels": [
+      "Email",
+      "Instagram",
+      "LinkedIn"
+    ],
+    "budget": 7384,
+    "timeline": "Holiday Blitz (14 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Moore-Chandler",
+    "business_objective": "Increase conversions by 53%",
+    "target_audience": "Healthcare administrators",
+    "key_message": "Drive customer loyalty and retention",
+    "channels": [
+      "LinkedIn",
+      "Instagram",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Always-on Evergreen",
+    "success_metrics": "Cost per Acquisition (CPA)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "Harris, Daniels and Phillips",
+    "business_objective": "Increase conversions by 43%",
+    "target_audience": "Freelance developers",
+    "key_message": "Improve efficiency and reduce manual work",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 13388,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "No competitor mentions"
+  },
+  {
+    "campaign_name": "King, Moore and Potts",
+    "business_objective": "Increase conversions by 12%",
+    "target_audience": "Freelance developers",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Email",
+      "LinkedIn",
+      "Instagram"
+    ],
+    "budget": null,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Must include compliance disclaimer"
+  },
+  {
+    "campaign_name": "Ross Ltd",
+    "business_objective": "Increase conversions by 37%",
+    "target_audience": "Small business owners",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "Email"
+    ],
+    "budget": 8050,
+    "timeline": "Flash Sale (7 days)",
+    "success_metrics": "Marketing Qualified Leads (MQLs)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Hall, Chapman and Irwin",
+    "business_objective": "Increase conversions by 24%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Unlock creative potential with new tools",
+    "channels": [
+      "Instagram",
+      "Google Ads",
+      "Email"
+    ],
+    "budget": 9818,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Return on Ad Spend (ROAS)",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Herrera and Sons",
+    "business_objective": "Increase conversions by 21%",
+    "target_audience": "E-commerce managers",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Email",
+      "Google Ads",
+      "LinkedIn"
+    ],
+    "budget": null,
+    "timeline": "Q4 Push (60 days)",
+    "success_metrics": "Conversion rate",
+    "constraints": "Requires legal approval before publishing"
+  },
+  {
+    "campaign_name": "Reed, Sanchez and Mcknight",
+    "business_objective": "Increase conversions by 28%",
+    "target_audience": "Mid-market IT Directors",
+    "key_message": "Scale your infrastructure seamlessly",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Email"
+    ],
+    "budget": null,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Brand Awareness",
+    "constraints": "Strict brand color guidelines"
+  },
+  {
+    "campaign_name": "Garza-Stone",
+    "business_objective": "Increase conversions by 28%",
+    "target_audience": "Small business owners",
+    "key_message": "Boost ROI with AI-driven insights",
+    "channels": [
+      "Instagram",
+      "LinkedIn",
+      "Google Ads"
+    ],
+    "budget": 7420,
+    "timeline": "Launch in 30 days",
+    "success_metrics": "Brand Awareness",
+    "constraints": "No competitor mentions"
+  }
+]
